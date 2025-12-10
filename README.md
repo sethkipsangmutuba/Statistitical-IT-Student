@@ -1,1 +1,1 @@
-# Statistitical-IT-Student
+# Statistitical-IT-Student assignment
